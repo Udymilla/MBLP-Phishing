@@ -1,0 +1,13 @@
+# Ambiente virtual
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset cacheado (baixado automaticamente na primeira execução)
+data/phishing_raw.csv
+
+# Arquivo temporário de curvas downsampled (gerado por build_dashboard.py)
+results/tables/loss_curves_lite.json
